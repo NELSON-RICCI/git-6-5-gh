@@ -1,0 +1,5 @@
+total 12
+drwxr-xr-x 3 staandard-ubu staandard-ubu 4096 Nov 30 17:51 ./
+drwxr-x--- 4 staandard-ubu staandard-ubu 4096 Nov 30 17:32 ../
+drwxr-xr-x 7 staandard-ubu staandard-ubu 4096 Nov 30 17:34 .git/
+-rw-r--r-- 1 staandard-ubu staandard-ubu    0 Nov 30 17:51 f1.txt
